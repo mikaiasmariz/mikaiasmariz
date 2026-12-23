@@ -29,6 +29,8 @@ Busco oportunidades de **estágio e técnico de informática/suporte no DF** (pr
 - [perfil-PVC](https://github.com/mikaiasmariz/perfil-PVC) — site institucional em HTML/CSS para empresa de esquadrias de PVC (janelas e portas)
 - [Trabalhos-Programacao-Para-Web](https://github.com/mikaiasmariz/Trabalhos-Programacao-Para-Web) — trabalhos e portfólio da disciplina de Programação para Web (PW1) do IFB
 
+- [CSA — Controle e Saída de Alunos](https://github.com/jacksonldc/CSA) — projeto integrador da faculdade (IFB), desenvolvido em equipe
+
 ### 🤖 Linguagens e Tecnologias
 
 <img 
