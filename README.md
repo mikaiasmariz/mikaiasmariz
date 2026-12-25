@@ -1,4 +1,4 @@
-# Mikaías Mariz
+# Mikaías Mariz 💜
 
 **`Técnico em Informática | Suporte, Redes e Cloud`**
 
@@ -13,7 +13,7 @@ Busco oportunidades de **estágio e técnico de informática/suporte no DF** (pr
     <a href="https://www.instagram.com/mikaiasmariz" target="_blank">
         <img src="https://img.shields.io/badge/Instagram-004aad?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
     </a>
-    <a href="mailto:mikaias410@gmail.com">
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mikaias410@gmail.com" target="_blank">
         <img src="https://img.shields.io/badge/Gmail-004aad?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
     </a>
     <a href="https://www.credly.com/go/ZqIC3f6Y" target="_blank">
