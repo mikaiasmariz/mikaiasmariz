@@ -1,4 +1,4 @@
-# Mikaías Mariz 💜
+# Mikaías Mariz
 
 **`Técnico em Informática | Suporte, Redes e Cloud`**
 
