@@ -9,7 +9,7 @@ Busco oportunidades de **estágio e técnico de informática/suporte no DF** (pr
 <p align="left">
     <a href="https://www.linkedin.com/in/mikaías-de-lima" target="_blank">
         <img
-            src="https://custom-icon-badges.demolab.com/github/followers/mikaiasmariz?color=7233bf&labelColor=4a148c&style=for-the-badge&logo=linkedin&label=Linkedin&logoColor=white"
+            src="https://img.shields.io/badge/LinkedIn-7233bf?style=for-the-badge&logo=linkedin&logoColor=white"
         />
     </a>
 </p>
@@ -26,10 +26,10 @@ Busco oportunidades de **estágio e técnico de informática/suporte no DF** (pr
 
 ### 🚀 Projetos
 
-- [perfil-PVC](https://github.com/mikaiasmariz/perfil-PVC) — site institucional em HTML/CSS para empresa de esquadrias de PVC (janelas e portas)
-- [Trabalhos-Programacao-Para-Web](https://github.com/mikaiasmariz/Trabalhos-Programacao-Para-Web) — trabalhos e portfólio da disciplina de Programação para Web (PW1) do IFB
+- [perfil-PVC](https://github.com/mikaiasmariz/perfil-PVC) — site da Perfil PVC Esquadrias, focado em manutenção de esquadrias de PVC e venda/instalação de motores de persianas, com animações de scroll (a persiana abre e fecha rolando a página), responsivo para celular, tablet e computador e orçamento direto pelo WhatsApp. Publicado no [GitHub Pages](https://mikaiasmariz.github.io/perfil-PVC/)
+- [Trabalhos-Programacao-Para-Web](https://github.com/mikaiasmariz/Trabalhos-Programacao-Para-Web) — trabalhos e portfólio da disciplina de Programação para Web (PW1) do IFB, em HTML, CSS e JavaScript
 
-- [CSA — Controle e Saída de Alunos](https://github.com/jacksonldc/CSA) — projeto integrador da faculdade (IFB), desenvolvido em equipe
+- [CSA — Controle e Saída de Alunos](https://github.com/jacksonldc/CSA) — projeto integrador do IFB desenvolvido em equipe para controle de saída de alunos
 
 ### 🤖 Linguagens e Tecnologias
 
