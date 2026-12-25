@@ -33,7 +33,7 @@ Busco oportunidades de **estágio e técnico de informática/suporte no DF** (pr
 
 ### 🚀 Projetos
 
-- [perfil-PVC](https://github.com/mikaiasmariz/perfil-PVC) — site da Perfil PVC Esquadrias, focado em manutenção de esquadrias de PVC e venda/instalação de motores de persianas, com animações de scroll (a persiana abre e fecha rolando a página), responsivo para celular, tablet e computador, tema claro/escuro automático conforme o aparelho do visitante (com botão para trocar) e orçamento direto pelo WhatsApp. Publicado no [GitHub Pages](https://mikaiasmariz.github.io/perfil-PVC/)
+- [perfil-PVC](https://github.com/mikaiasmariz/perfil-PVC) — site da Perfil PVC Esquadrias, focado em manutenção de esquadrias de PVC e venda/instalação de motores de persianas, com animações de scroll (a persiana abre e fecha rolando a página), responsivo para celular, tablet e computador e orçamento direto pelo WhatsApp. Publicado no [GitHub Pages](https://mikaiasmariz.github.io/perfil-PVC/?v=6)
 - [Trabalhos-Programacao-Para-Web](https://github.com/mikaiasmariz/Trabalhos-Programacao-Para-Web) — trabalhos e portfólio da disciplina de Programação para Web (PW1) do IFB, em HTML, CSS e JavaScript
 
 - [CSA — Controle e Saída de Alunos](https://github.com/jacksonldc/CSA) — projeto integrador do IFB desenvolvido em equipe para controle de saída de alunos
