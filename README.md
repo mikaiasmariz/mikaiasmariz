@@ -8,16 +8,16 @@ Busco oportunidades de **estágio e técnico de informática/suporte no DF** (pr
 
 <p align="left">
     <a href="https://www.linkedin.com/in/mikaías-de-lima" target="_blank">
-        <img src="https://img.shields.io/badge/LinkedIn-7233bf?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+        <img src="https://img.shields.io/badge/LinkedIn-004aad?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://www.instagram.com/mikaiasmariz" target="_blank">
-        <img src="https://img.shields.io/badge/Instagram-7233bf?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+        <img src="https://img.shields.io/badge/Instagram-004aad?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
     </a>
     <a href="mailto:mikaias410@gmail.com">
-        <img src="https://img.shields.io/badge/Gmail-7233bf?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+        <img src="https://img.shields.io/badge/Gmail-004aad?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
     </a>
     <a href="https://www.credly.com/go/ZqIC3f6Y" target="_blank">
-        <img src="https://custom-icon-badges.demolab.com/badge/IBM%20AI%20Literacy-7233bf?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM AI Literacy" />
+        <img src="https://custom-icon-badges.demolab.com/badge/IBM%20AI%20Literacy-004aad?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM AI Literacy" />
     </a>
 </p>
 
