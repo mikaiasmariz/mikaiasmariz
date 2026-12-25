@@ -16,7 +16,7 @@ Busco oportunidades de **estágio e técnico de informática/suporte no DF** (pr
     <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mikaias410@gmail.com" target="_blank">
         <img src="https://img.shields.io/badge/Gmail-004aad?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
     </a>
-    <a href="https://www.credly.com/go/ZqIC3f6Y" target="_blank">
+    <a href="https://www.credly.com/go/ZqlC3f6Y" target="_blank">
         <img src="https://custom-icon-badges.demolab.com/badge/IBM%20AI%20Literacy-004aad?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM AI Literacy" />
     </a>
 </p>
